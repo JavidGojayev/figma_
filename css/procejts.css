@@ -1,0 +1,414 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: none;
+  text-decoration: none;
+  list-style-type: none;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 0;
+}
+.links a {
+  color: black;
+}
+.links {
+  display: flex;
+  gap: 30px;
+}
+.search {
+  display: flex;
+  gap: 20px;
+}
+.second-image {
+  background: url(../images/projects/back.png) no-repeat;
+  background-size: cover;
+  height: 600px;
+  background-position-y: 20%;
+  border-top-left-radius: 70px;
+  border-top-right-radius: 70px;
+}
+.our-projects {
+  height: 3000px;
+  padding: 30px;
+  position: relative;
+  margin-top: -100px;
+  background-color: white;
+  border-top-left-radius: 70px;
+  border-top-right-radius: 70px;
+  border-bottom-left-radius: 70px;
+  border-bottom-right-radius: 70px;
+  z-index: 1;
+}
+
+.title-parag p {
+  width: 350px;
+  height: 130px;
+}
+.projects-title {
+  display: flex;
+  justify-content: space-between;
+}
+.scrol {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.scrol-arrow {
+  padding: 20px;
+  width: 64px;
+  height: 64px;
+  border: 1px solid black;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(35px);
+}
+.white-black {
+  display: flex;
+  gap: 25px;
+  width: 200px;
+  height: 55px;
+  border: 2px solid black;
+  border-radius: 40px;
+  justify-content: center;
+  align-items: center;
+  transform: translateY(30px);
+  position: relative;
+}
+.bt-white {
+  color: white;
+  background-color: black;
+  width: 72px;
+  height: 41px;
+  border-radius: 40px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(-10px);
+}
+.bt-white a {
+  color: white;
+}
+.bt-black a {
+  color: black;
+}
+.scrol h2 {
+  font-size: 70px;
+  font-weight: 400;
+}
+.travel-bt {
+  width: 150px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.travel-bt a {
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.vil-main img {
+  width: 420px;
+  height: 400px;
+}
+.villa {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.house-bt {
+  width: 270px;
+  height: 45px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.house-bt a {
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.bt-bt {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.find-bt {
+  width: 300px;
+  height: 50px;
+  background: none;
+  border: 2px solid black;
+  border-radius: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 30px;
+}
+.find-bt a {
+  color: black;
+  display: flex;
+  gap: 60px;
+}
+.vil-main h3 {
+  font-weight: 600;
+  font-size: 30px;
+  margin-top: 15px;
+}
+.projects-images {
+  display: grid;
+  grid-template-columns: repeat(3, 450px);
+  transform: translateY(150px);
+  grid-template-rows: repeat(3, 800px);
+}
+.pool-main h3 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+.pool-travel {
+  width: 200px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pool-travel a {
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.pool-house {
+  width: 220px;
+  height: 45px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.pool-house a {
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.pool {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.top {
+  margin-top: 16px;
+}
+.garden-main h3 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-top: 15px;
+}
+.garden-travel {
+  width: 200px;
+  height: 40px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.garden-travel a {
+  color: black;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.garden-house {
+  width: 270px;
+  height: 45px;
+  border-radius: 40px;
+  background-color: rgba(226, 229, 232, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.garden-house a {
+  color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+.garden {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.tops {
+  margin-top: 30px;
+}
+
+.blue {
+  color: #11a3ff;
+  text-align: center;
+}
+.request-box {
+  transform: translateY(230px);
+  width: 610px;
+  height: 310px;
+  background-color: #1d1d1d;
+  border-radius: 25px;
+  color: white;
+}
+.req-title {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+.rebox {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.req-title h3 {
+  margin-top: 30px;
+  font-size: 22px;
+}
+.slide-button {
+  background-color: white;
+  border-radius: 40px;
+  width: 250px;
+  height: 60px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-around;
+}
+.slide {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  transform: translateY(50px);
+}
+.white-arrw {
+  background-color: black;
+  border-radius: 50%;
+  padding: 18px;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  transform: translateX(15px);
+}
+.slide-button a {
+  color: black;
+}
+
+footer {
+  background-color: black;
+  height: 800px;
+  transform: translateY(300px);
+  position: absolute;
+  z-index: -1;
+  width: 100%;
+  padding: 100px 0px;
+}
+
+.foot-logo {
+  text-align: center;
+}
+.foot-logo p {
+  color: white;
+  margin-top: 50px;
+}
+.white-line {
+  width: 1250px;
+  height: 1px;
+  background-color: white;
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
+.foot-links {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-around;
+  margin-top: 40px;
+}
+.foot-links a {
+  color: white;
+}
+.end-line {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+  gap: 50px;
+}
+.end-line a {
+  color: white;
+  font-weight: 400;
+  font-size: 14px;
+}
+.foot-boxes p {
+  color: white;
+  opacity: 60%;
+  font-weight: 400;
+  font-size: 14px;
+}
+.foot-boxes h3 {
+  color: white;
+  font-weight: 400;
+  font-size: 16px;
+}
+.foot-boxes {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 50px;
+}
+.alt {
+  display: flex;
+  gap: 30px;
+}
+.ft {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+.foot-input {
+  background: none;
+  border: none;
+  border-bottom: 1px solid grey;
+  width: 200px;
+}
+.coprywrite p {
+  color: #fff;
+  opacity: 35%;
+  font-weight: 400;
+  font-size: 14px;
+}
+.coprywrite {
+  display: flex;
+  justify-content: center;
+  margin-top: 50px;
+}
